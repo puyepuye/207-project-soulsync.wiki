@@ -6,3 +6,6 @@ for documentation on all the endpoints, please refer to this link:
 https://sendbird.com/docs/chat/platform-api/v3/overview
 
 For the API key, please hit up Mac.
+
+Once you do have the API key, follow this guide to put into your environment variable, save it as 
+`SENDBIRD_API_KEY`
